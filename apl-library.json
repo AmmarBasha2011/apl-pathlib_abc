@@ -1,0 +1,20 @@
+{
+  "name": "pathlib_abc",
+  "package": "pathlib_abc",
+  "version": "1.0.0",
+  "title": "مكتبة pathlib_abc للغة APL",
+  "description": "مكتبة pathlib_abc للغة APL. كلمات عربية للغة APL تلف حزمة pathlib_abc.",
+  "entry": "pathlib_abc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pathlib_abc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pathlib_abc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pathlib_abc"
+}
