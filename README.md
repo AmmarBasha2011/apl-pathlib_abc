@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة pathlib_abc للغة APL
 
 مكتبة pathlib_abc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pathlib_abc`.
